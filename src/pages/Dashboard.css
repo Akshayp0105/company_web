@@ -1,0 +1,332 @@
+.dashboard-page {
+    background: linear-gradient(to right, #0f0f0f, #1a1a1a);
+    min-height: 100vh;
+    padding: 2rem;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+}
+
+.dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.dashboard-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.back-button {
+    background-color: #ff2e2e;
+    color: white;
+    border: none;
+    padding: 0.7rem 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 1.5rem;
+    transition: background-color 0.3s;
+}
+
+.back-button:hover {
+    background-color: #e6001f;
+}
+
+.dashboard-header h1 {
+    font-size: 2.2rem;
+    color: #ffffff;
+}
+
+.dashboard-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+}
+
+.dashboard-card {
+    background-color: #121212;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 0 15px rgba(255, 46, 46, 0.15);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.2rem;
+    border-bottom: 1px solid #2a2a2a;
+    padding-bottom: 0.8rem;
+}
+
+.card-header h2 {
+    font-size: 1.4rem;
+    color: #ff2e2e;
+}
+
+.edit-button {
+    background-color: transparent;
+    color: #ff2e2e;
+    border: 1px solid #ff2e2e;
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.edit-button:hover {
+    background-color: #ff2e2e;
+    color: white;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #cccccc;
+    font-weight: 600;
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #2a2a2a;
+    border-radius: 5px;
+    background-color: #1e1e1e;
+    color: white;
+    font-size: 0.95rem;
+}
+
+.form-control:focus {
+    border-color: #ff2e2e;
+    outline: none;
+}
+
+.save-button {
+    background-color: #ff2e2e;
+    color: white;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background-color 0.3s;
+}
+
+.save-button:hover {
+    background-color: #e6001f;
+}
+
+/* Profile Photo Styles */
+.profile-photo-container {
+    text-align: center;
+}
+
+.photo-wrapper {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ff2e2e;
+}
+
+.edit-photo-button {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background-color: #ff2e2e;
+    color: white;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.user-name {
+    font-size: 1.4rem;
+    margin: 0.5rem 0 0.2rem;
+}
+
+.user-role {
+    color: #cccccc;
+    margin: 0;
+}
+
+/* Project Upload Styles */
+.input-group {
+    display: flex;
+}
+
+.projects-list {
+    margin-top: 1.5rem;
+}
+
+.projects-list h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.8rem;
+    color: #cccccc;
+}
+
+.no-projects, .no-qualifications {
+    color: #777;
+    font-style: italic;
+}
+
+.project-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem;
+    background-color: #1e1e1e;
+    border-radius: 5px;
+    margin-bottom: 0.5rem;
+}
+
+.project-item a {
+    color: #ff2e2e;
+    text-decoration: none;
+    flex-grow: 1;
+    margin-right: 1rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.project-item a:hover {
+    text-decoration: underline;
+}
+
+.remove-button {
+    background-color: transparent;
+    color: #ff2e2e;
+    border: 1px solid #ff2e2e;
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.remove-button:hover {
+    background-color: #ff2e2e;
+    color: white;
+}
+
+/* File Upload Styles */
+.file-input-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.file-input {
+    display: none;
+}
+
+.file-label {
+    background-color: #ff2e2e;
+    color: white;
+    padding: 0.7rem 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 1rem;
+    transition: background-color 0.3s;
+}
+
+.file-label:hover {
+    background-color: #e6001f;
+}
+
+.file-name {
+    color: #cccccc;
+}
+
+/* Qualifications Styles */
+.qualifications-content p {
+    white-space: pre-line;
+    line-height: 1.6;
+}
+
+.no-qualifications {
+    color: #777;
+    font-style: italic;
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+    .dashboard-content {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-page {
+        padding: 1rem;
+    }
+
+    .input-group {
+        flex-direction: column;
+    }
+
+    .input-group button {
+        margin-left: 0;
+        margin-top: 0.5rem;
+    }
+
+    .file-input-wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .file-label {
+        margin-right: 0;
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* Achievements Styles */
+.achievements-content p {
+    white-space: pre-line;
+    line-height: 1.6;
+}
+
+.no-achievements {
+    color: #777;
+    font-style: italic;
+}
+
+/* File Upload Styles */
+.file-input-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.file-input {
+    display: none;
+}
+
+.file-label {
+    background-color: #ff2e2e;
+    color: white;
+    padding: 0.7rem 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 1rem;
+    transition: background-color 0.3s;
+}
+
+.file-label:hover {
+    background-color: #e6001f;
+}
+
+.file-name {
+    color: #cccccc;
+}
